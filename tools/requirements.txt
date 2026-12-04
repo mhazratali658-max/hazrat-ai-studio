@@ -1,0 +1,3 @@
+# Core editor needs only ffmpeg (system) + Python 3 — nothing to pip install.
+# Optional auto-captions (free, offline):
+openai-whisper
