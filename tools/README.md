@@ -24,3 +24,13 @@ python3 editor_menu.py   # শুরু করুন
 ## সীমাবদ্ধতা (সত্যি কথা)
 - ব্যাকগ্রাউন্ড রিমুভ / মুখ চিনে অটো-ক্রপের মতো ভারী AI GPU ছাড়া ধীর; চাইলে পরের ধাপে যোগ করা যাবে।
 - Whisper CPU-তে চলে; বড় ভিডিওতে সময় লাগতে পারে (small মডেল ভালো ব্যালান্স)।
+
+## v3 — প্রম্পট দিলেই ভিডিও + আরও AI
+| কাজ | টুল |
+|---|---|
+| **প্রম্পট → ন্যারেশনসহ ভিডিও** (অফলাইন, সাথে সাথে) | `python3 prompt_to_video.py "আপনার গল্প..."` |
+| **আসল AI text-to-video** (ফ্রি GPU) | `TextToVideo_Colab.ipynb` Colab-এ খুলুন, প্রম্পট লিখুন |
+| নিজের endpoint দিয়ে text-to-video | `text_to_video.py` (T2V_API_URL সেট করে) |
+| **ভয়েসওভার** (টেক্সট → ভয়েস, ফ্রি) | `python3 voiceover.py "Hello" out.mp3` |
+| **ব্যাকগ্রাউন্ড রিমুভ** (ছবি/ভিডিও) | `python3 bg_remove.py in.mp4 out.mp4` (pip install rembg) |
+| **মুখ চিনে অটো Shorts ক্রপ** | `python3 face_shorts.py in.mp4 out.mp4` (pip install opencv-python) |
